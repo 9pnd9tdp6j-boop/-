@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مصحة المجانين الوردية</title>
+<meta name="claude:search" content="لعبة ويب عربية وردية عن بقرة مشاغبة ودب نعسان في مصحة خيالية. فيها غرف للمقالب والنوم والتحقيق والشكاوى واختبار ورسائل سرية ونهاية مخفية.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffeef7;--soft:#ffd3e9;--mid:#ff8cc6;--hot:#e6007e;--ink:#a3155f;--w:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg) radial-gradient(var(--soft) 3px,transparent 4px) 0 0/34px 34px;color:var(--ink);font:500 17px/1.7 'Baloo Bhaijaan 2',Tahoma,sans-serif;overflow-x:hidden}
+main,header,nav{max-width:760px;margin:auto;padding:10px 14px;position:relative;z-index:1}
+h1,h2{color:var(--hot);text-align:center;line-height:1.35;margin:8px 0;text-shadow:2px 3px 0 var(--w)}
+.sign{background:var(--w);border:6px dashed var(--mid);border-radius:40px;box-shadow:0 9px 0 var(--mid);padding:10px}
+nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+button{font:inherit;font-weight:800;border:3px solid var(--w);border-radius:99px;background:var(--hot);color:var(--w);padding:6px 15px;box-shadow:0 5px 0 var(--mid);cursor:pointer}
+button:active{transform:translateY(5px) scale(.95);box-shadow:none}
+nav button{background:var(--w);color:var(--hot);border-color:var(--mid)}
+nav button.on{background:var(--hot);color:var(--w)}
+.card{background:var(--w);border:4px solid var(--soft);border-radius:28px;padding:14px;margin:14px 0;box-shadow:0 8px 0 var(--soft)}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center}
+.pet{width:140px;height:150px;cursor:pointer;animation:bob 2.5s ease-in-out infinite}
+.pet+.pet{animation-delay:-1.2s}
+.wig{animation:wig .25s 6!important}
+.say{text-align:center;background:var(--soft);border-radius:22px;padding:10px;min-height:52px;margin-top:12px;font-weight:800}
+.num{font-size:34px;font-weight:800;color:var(--hot)}
+.stage{position:relative;text-align:center;background:linear-gradient(var(--soft),var(--w));border-radius:28px;padding:10px;font-size:34px}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.gal button{background:var(--w);color:var(--ink);border:8px solid var(--w);border-radius:18px;font-size:15px}
+.gal span{display:block;font-size:48px;background:var(--soft);border-radius:12px}
+.bar{height:20px;background:var(--soft);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--hot);transition:width .5s}
+input{font:inherit;width:100%;border:3px solid var(--mid);border-radius:99px;padding:8px 14px;color:var(--ink);background:var(--w)}
+#pop{position:fixed;inset:0;background:#ff8cc6aa;display:none;place-items:center;z-index:9;padding:20px}
+#pop .card{max-width:360px;text-align:center}
+.fl{position:fixed;bottom:-50px;font-size:26px;animation:up 14s linear infinite;opacity:.6;pointer-events:none}
+@keyframes bob{50%{transform:translateY(-9px)}}
+@keyframes wig{50%{transform:rotate(14deg) scale(1.1)}}
+@keyframes up{to{transform:translateY(-115vh) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+#story{position:fixed;inset:0;z-index:8;overflow:auto;background:var(--bg);padding:calc(14px + env(safe-area-inset-top,0px)) 14px 30px;text-align:center}
+#story>div{max-width:560px;margin:auto}
+canvas{width:100%;height:100px;background:var(--bg);border:3px dashed var(--mid);border-radius:18px;touch-action:none}
+.hero{width:120px;height:130px}
+.hand{font-size:64px;transition:transform .7s;display:inline-block}
+.boom{animation:boom .15s 14}
+.run{display:inline-block;font-size:40px;animation:run 2.5s ease-in forwards}
+.fl{z-index:8}
+@keyframes boom{25%{transform:translate(9px,-6px)}75%{transform:translate(-9px,6px)}}
+@keyframes run{to{transform:translateX(-110vw) rotate(-30deg)}}
+#snd{position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:10}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+<symbol id="cow" viewBox="0 0 120 130"><path d="M32 30Q18 4 42 18M88 30Q102 4 78 18" stroke="#ff8cc6" stroke-width="8" fill="none" stroke-linecap="round"/><ellipse cx="18" cy="48" rx="17" ry="10" fill="#ff8cc6"/><ellipse cx="102" cy="48" rx="17" ry="10" fill="#ff8cc6"/><ellipse cx="60" cy="108" rx="34" ry="22" fill="#fff" stroke="#ff8cc6" stroke-width="3"/><circle cx="60" cy="58" r="40" fill="#fff" stroke="#ff8cc6" stroke-width="3"/><path d="M27 37q13-20 27-12q0 24-27 12" fill="#ffaad5"/><circle cx="45" cy="54" r="8" fill="#a3155f"/><circle cx="75" cy="54" r="5" fill="#a3155f"/><circle cx="47" cy="51" r="3" fill="#fff"/><ellipse cx="60" cy="78" rx="28" ry="18" fill="#ffc0de"/><circle cx="50" cy="73" r="3" fill="#e6007e"/><circle cx="70" cy="73" r="3" fill="#e6007e"/><path d="M49 83q11 11 22 0" stroke="#a3155f" stroke-width="3" fill="none"/><path d="M60 19l-18-10v20zM60 19l18-10v20z" fill="#e6007e"/></symbol>
+<symbol id="bear" viewBox="0 0 120 130"><g fill="#b9785f"><circle cx="28" cy="28" r="16"/><circle cx="92" cy="28" r="16"/><ellipse cx="60" cy="106" rx="36" ry="23"/><circle cx="60" cy="60" r="42"/></g><g fill="#ffb3d7"><circle cx="28" cy="28" r="8"/><circle cx="92" cy="28" r="8"/><ellipse cx="60" cy="76" rx="22" ry="17"/><circle cx="32" cy="70" r="6"/><circle cx="88" cy="70" r="6"/></g><path d="M36 55q8 8 16 0M68 55q8 8 16 0M50 80q10 9 20 0" stroke="#8a3f55" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="60" cy="69" rx="8" ry="5" fill="#8a3f55"/><path d="M28 30Q60-8 96 26L112 12Q108 40 92 34Z" fill="#ff5cad"/><circle cx="112" cy="12" r="8" fill="#fff"/></symbol>
+</svg>
+<div id="deco"></div>
+<header><div class="sign"><h1>🎀 PINK CRAZY ASYLUM<br>مصحة المجانين الوردية 🏥</h1></div>
+<div class="row" style="margin-top:16px"><button id="snd">🔇 الأصوات مطفأة</button><button onclick="secret()" aria-label="قلب غامض">💗</button></div></header>
+<nav id="nav"></nav>
+<main><div id="room"></div><div class="say" id="say" aria-live="polite">اضغطوا على البقرة أو الدب… على مسؤوليتكم 🎀</div></main>
+<div id="pop" onclick="this.style.display='none'"><div class="card"><div id="pt" style="font-size:20px;font-weight:800"></div><br><button>حاضر يا فندم 💕</button></div></div>
+<script>
+const $=i=>document.getElementById(i),R=a=>a[Math.random()*a.length|0];
+let S={v:7,z:14,l:99,p:0,found:{}};try{Object.assign(S,JSON.parse(localStorage.getItem('pca')))}catch(e){}
+const save=()=>{try{localStorage.setItem('pca',JSON.stringify(S))}catch(e){}};
+let snd=false,ac;
+function beep(f=500){if(!snd)return;ac=ac||new AudioContext;const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.frequency.setValueAtTime(f,t);o.frequency.exponentialRampToValueAtTime(f*1.8,t+.15);g.gain.setValueAtTime(.15,t);g.gain.exponentialRampToValueAtTime(.001,t+.25);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.25)}
+const tune=[523,659,784,659,880,784,659,0,587,698,880,698,784,659,523,0,659,784,1047,988,880,784,880,0,784,659,587,659,523,0,523,0];
+let ni=0,song;
+function note(){const f=tune[ni++%tune.length];if(!f)return;const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(.001,t);g.gain.linearRampToValueAtTime(.12,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+.4);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.42)}
+$('snd').remove();
+function go(){ac=ac||new AudioContext;ac.resume();snd=true;if(!song)song=setInterval(()=>{if(ac.state=='running')note()},260)}
+['click','touchend','keydown'].forEach(v=>document.addEventListener(v,go,true));
+go();
+const say=t=>{$('say').textContent=t};
+const pop=t=>{$('pt').textContent=t;$('pop').style.display='grid';beep(700)};
+const pet=(n)=>`<svg class="pet" id="p-${n}" onclick="poke('${n}')" role="img" aria-label="${n=='cow'?'البقرة':'الدب'}"><use href="#${n}"/></svg>`;
+const talk={cow:['موووو! أنا بريئة، الوسادة هي التي هاجمتني 🐮','خبّأت جواربك في الثلاجة… أقصد ماذا؟','أنا لست مزعجة، أنا ترفيه مجاني ✨','دبدوب… دبدوب… دبدووووب!'],bear:['خمس دقائق فقط… يعني حتى الخميس 😴','من أيقظني؟ لا تقولي موووو','أضحك لأني تعبت من الغضب 😂','أطالب بحقي الدستوري في القيلولة']};
+function wig(n){const e=$('p-'+n);if(e){e.classList.remove('wig');e.getBoundingClientRect();e.classList.add('wig')}}
+function poke(n){wig(n);say(R(talk[n]));beep(n=='cow'?220:130)}
+const card=(h,b)=>`<div class="card"><h2>${h}</h2>${b}</div>`;
+const list=a=>'<ul>'+a.map(x=>`<li>${x}</li>`).join('')+'</ul>';
+const btn=(t,f)=>`<button onclick="${f}">${t}</button>`;
+const count=(k,n,t)=>{S[k]+=n;save();$(k).textContent=S[k];say(t);beep()};
+
+const Q=[['لماذا وُجدت ملعقة تحت وسادة الدب؟',['كانت متعبة','البقرة تزرع ملاعق','هذه ملعقة أحلام']],['من أكل ملف التحقيق؟',['كان بطعم الفراولة','الدب استعمله غطاء','موووو (رفض التعليق)']],['ما رأيك بالهدوء؟',['لم أقابله قط','لذيذ','أخذته البقرة رهينة']],['أين كنت الساعة 3 فجراً؟',['أغني للسقف','نائم ونائم ونائم','ألبس الدب تنورة']]];
+let qi=0,ti=0,score=0;
+const T=[['الساعة 3 فجراً وعندك طبل:',['أعزف حفلة كاملة',2],['أستعمله وسادة',0]],['رأيت زراً مكتوباً عليه «لا تضغط»:',['ضغطته قبل أن أقرأ',2],['أنام بجانبه',0]],['صديقك نائم:',['أرسم له شارباً وردياً',2],['أنام معه تضامناً',0]],['خطتك لهذا اليوم:',['47 مقلباً ونصف',2],['أن أصحو… ربما',0]],['تضحك متى؟',['قبل النكتة',2],['بعدها بيومين',1]]];
+const P=[['🪶 دغدغة بالريشة','🐻🪶😂','ضحك الدب وهو نائم ثم سأل: من أنا؟'],['🥁 طبل مفاجئ','🐮🥁😱','قفز الدب إلى الثريا ولم ينزل بعد.'],['💄 مكياج النوم','🐻💋✨','استيقظ الدب أجمل من البقرة، فغضبت البقرة!'],['🧦 جورب على الأنف','🧦🐻🤢','حلم الدب أنه داخل جبنة.'],['🎂 كعكة على الوجه','🐻🎂😋','المقلب فشل: الدب أكل الكعكة وعاد للنوم.'],['📦 صندوق غامض','📦🐮💥','انقلب المقلب! علقت البقرة في صندوقها.']];
+const G=[['🐮🧁🐻','يوم سرقت كعكتك','قالت إن الكعكة طلبت اللجوء إلى معدتها.'],['🐻🛏️💤','النومة التاريخية','نام الدب واقفاً ومعه ملعقة.'],['🐮🎤🌙','حفلة الفجر','الجمهور: دب واحد يبكي ويضحك.'],['🛁🐮🫧','فيضان الفقاعات','المصحة كلها صارت رغوة وردية.'],['🐻🐮🛒','سباق الكراسي','الفائز: الجدار.'],['🤪💞🤪','صورة الصداقة','مجنونان… لكن معاً.']];
+const M=[['🐮','دبي العزيز، لم أزعجك اليوم. باقي 23 ساعة و59 دقيقة.'],['🐻','بقرتي، اشتقت للهدوء… ثم جاء الهدوء فاشتقت لكِ. لا تغتري.'],['🐮','خبأت لك بسكويتة تحت السرير. أكلت نصفها للتأكد من سلامتها.'],['🐻','أنا لا أنام هرباً منك… حسناً، أحياناً.'],['🐮','لو طردوك من المصحة سأخرج معك. من سأزعج غيرك؟'],['🐻','مجنونة أنتِ، ومن حسن حظي أني مثلك 💗']];
+
+const rooms={
+'🏥 الاستقبال':()=>card('🚨 وصل أخطر مجنونين! 🚨',`<div class="row">${pet('cow')}<span style="font-size:40px">💞</span>${pet('bear')}</div><p>تعلن المصحة، التي لا طبيب فيها ولا مدير، وصول <b>البقرة المشاغبة</b> و<b>الدب النعسان</b>. الرجاء إخفاء الملاعق والوسائد والكعك.</p>`+list(['قانون 1: الهدوء ممنوع إلا للدب، ولن يحصل عليه.','قانون 2: كل شيء وردي، حتى الحساء.','قانون 3: من يضحك أخيراً كان نائماً.'])+`<div class="row">${btn('🎫 اختموا دخولي',"pop('تم قبولكما! الغرفة رقم ♾️، السرير واحد والوسائد أربعون 🎀')")}</div>`),
+'🐮 ملف البقرة':()=>card('ملف النزيلة: البقرة',`<div class="row">${pet('cow')}<div>الاسم الحركي: إعصار الفراولة<br>درجة الخطورة: 🎀🎀🎀🎀🎀<br>الهواية: قول «موووو» في الآذان<br>المخالفات: <span class="num" id="v">${S.v}</span></div></div>`+list(['ربطت أشرطة وردية بأذني الدب.','أطلقت 200 فقاعة في ساعة القيلولة.','بدّلت وسادته بكعكة.','ادّعت أنها منبّه رسمي.','رقصت فوق سريره بحذاء له صوت.'])+`<div class="row">${btn('➕ مخالفة جديدة',"count('v',1,R(['لعقت مقبض الباب بحجة أنه حلوى','علّمت الوسائد الطيران','ضحكت بصوت غير مرخّص','رسمت قلباً على أنف الدب']))")}</div>`),
+'🐻 ملف الدب':()=>card('ملف النزيل: الدب',`<div class="row">${pet('bear')}<div>الاسم الحركي: غيمة الكسل<br>المهارة: النوم أثناء الكلام<br>ساعات النوم: <span class="num" id="z">${S.z}</span><br>الضحكات: <span class="num" id="l">${S.l}</span></div></div>`+list(['08:00 استيقظ بالخطأ.','08:02 اعتذر للسرير وعاد.','13:00 ضحك في حلمه على نكتة لم تُقل.','18:00 طلب استراحة من الاستراحة.'])+`<div class="row">${btn('😴 ساعة نوم',"count('z',1,'شخخخ… 💤')")}${btn('😂 ضحكة',"count('l',1,'ههههه حتى اهتز السرير')")}</div>`),
+'🔍 التحقيق':()=>{const q=Q[qi%Q.length];return card('🔦 مصباح التحقيق الوردي',`<p><b>${q[0]}</b></p><div class="row">${q[1].map((a,i)=>btn(a,`answer(${i})`)).join('')}</div><p>المحقق اليوم دمية أرنب. لا يفهم شيئاً.</p>`)},
+'🌙 غرفة النوم':()=>card('🛏️ عملية: نَم إن استطعت',`<div class="stage"><div class="row">${pet('bear')}${pet('cow')}</div>🛏️🧸🌸</div><p>مستوى نعاس الدب</p><div class="bar"><i id="sl" style="width:50%"></i></div><div class="row" style="margin-top:14px">${btn('🐮 موووو',"sleep(-25,'🐮 موووووو! طار النوم')")}${btn('📣 أغنية',"sleep(-15,'غنّت بصوت غسالة غاضبة')")}${btn('🧸 دمية',"sleep(20,'الدب يحضن دميته بسلام')")}${btn('🥛 حليب فراولة',"sleep(30,'جفونه صارت ثقيلة…')")}</div>`),
+'🎪 المقالب':()=>card('🎪 مختبر المقالب',`<div class="stage" id="st">🐮😏🐻</div><p>نفّذتم <span class="num" id="p">${S.p}</span> مقلباً</p><div class="row">${P.map((x,i)=>btn(x[0],`prank(${i})`)).join('')}</div>`),
+'📝 الشكاوى':()=>card('📮 شكاوى الدب الرسمية',list(['البقرة تعدّ الخراف بصوت عالٍ وتخطئ عمداً.','وجدتُ شعري مربوطاً بفيونكة. أنا دب محترم.','أكلت عسلي وتركت لي رسالة شكر.','تسألني «هل أنت نائم؟» كل 9 ثوانٍ.'])+`<input id="c" placeholder="اكتب شكوى جديدة…" aria-label="شكوى جديدة"><div class="row" style="margin-top:12px">${btn('📨 أرسل الشكوى','complain()')}</div><ul id="cl"></ul>`),
+'🧪 الاختبار':()=>{if(ti>=T.length){const c=score*10;return card('🏆 النتيجة',`<div class="num" style="text-align:center">${c}%</div><p>${c>=70?'جنون بقري فاخر! أنتِ رئيسة الفوضى 🐮👑':c>=40?'تعادل خطير: نصف بقرة ونصف دب 🤝':'جنون دببي هادئ: تنام والمصحة تحترق ضحكاً 🐻👑'}</p><div class="row">${btn('🔁 من جديد','ti=score=0;draw()')}</div>`)}return card('من الأكثر جنوناً؟',`<p>السؤال ${ti+1} من ${T.length} (كل واحد يلعب بدوره)</p><p><b>${T[ti][0]}</b></p><div class="row">${T[ti].slice(1).map(a=>btn(a[0],`score+=${a[1]};ti++;draw()`)).join('')}</div>`)},
+'📸 المعرض':()=>card('📸 ألبوم الفضائح اللطيفة',`<div class="gal">${G.map((g,i)=>`<button onclick="pop(G[${i}][2])"><span>${g[0]}</span>${g[1]}</button>`).join('')}</div>`),
+'💌 الرسائل':()=>card('🤫 البريد السري',`<div class="row">${M.map((m,i)=>btn(m[0]+' 💌 '+(i+1),`pop(M[${i}][1]);found('m${i}')`)).join('')}</div><p>افتحوا الرسائل الست… قد يحدث شيء.</p>`),
+'🔐 النهاية':()=>{const n=Object.keys(S.found).length;return n<6?card('🔒 الباب مقفل',`<p>افتحوا كل الرسائل السرية أولاً (${n} من 6). أو ابحثوا عن قلب غامض…</p>`):end()}
+};
+const end=()=>card('🎉 الحقيقة الكبرى',`<div class="row">${pet('cow')}${pet('bear')}</div><p>بعد تحقيق طويل اتضح أن باب المصحة كان <b>مفتوحاً طوال الوقت</b>! لكن البقرة استعملته أرجوحة، والدب ظنه سريراً. فقررا البقاء معاً إلى الأبد 💗</p><div class="row">${btn('🎊 احتفال','party()')}</div>`);
+function secret(){$('room').innerHTML=end();party();pop('وجدتم القلب السري! جائزتكم: لا شيء، لكنه وردي 🎀')}
+function party(){for(let i=0;i<30;i++){const e=document.createElement('span');e.className='fl';e.textContent=R(['💖','🎀','⭐','🌸','🐮','🐻']);e.style.cssText=`left:${Math.random()*95}%;animation:up ${2+Math.random()*3}s linear forwards;opacity:1`;document.body.append(e);setTimeout(()=>e.remove(),5000)}beep(600)}
+function found(k){S.found[k]=1;save()}
+function answer(i){pop(R(['إجابة مريبة جداً! الأرنب يغمى عليه.','صدّقناك… وهذه أكبر مشكلة.','الحكم: حضن إجباري لمدة دقيقة.','تم تسجيل اعترافك بقلم فراولة.'])+' (قلتَ: '+Q[qi%Q.length][1][i]+')');qi++;draw()}
+let lv=50;
+function sleep(d,t){lv=Math.max(0,Math.min(100,lv+d));$('sl').style.width=lv+'%';wig(d<0?'cow':'bear');say(t);beep(d<0?250:400);if(lv==100){pop('نام الدب! معجزة! 💤 …البقرة تحضّر الطبل.');lv=50}if(!lv){pop('استيقظ الدب تماماً وقرر أن يوقظ الحي كله!');lv=50}}
+function prank(i){$('st').textContent=P[i][1];say(P[i][2]);count('p',1,P[i][2]);beep(300+i*90)}
+function complain(){const v=$('c').value.trim();if(!v)return say('اكتب الشكوى أولاً يا دبدوب');const li=document.createElement('li');li.textContent=v+' — '+R(['مرفوضة: البقرة لطيفة','تم تحويلها إلى الوسادة','أكلتها البقرة 🐮','قيد المراجعة حتى عام 3000']);$('cl').prepend(li);$('c').value='';beep()}
+delete rooms['🏥 الاستقبال'];
+let cur=Object.keys(rooms)[0];
+function draw(){$('room').innerHTML=rooms[cur]();[...$('nav').children].forEach(b=>b.className=b.textContent==cur?'on':'')}
+Object.keys(rooms).forEach(k=>{const b=document.createElement('button');b.textContent=k;b.onclick=()=>{cur=k;draw();beep()};$('nav').append(b)});
+for(let i=0;i<16;i++){const e=document.createElement('span');e.className='fl';e.textContent=R(['💗','🎀','⭐','☁️','🌸','🧸']);e.style.cssText=`left:${i*6.2}%;animation-delay:-${Math.random()*14}s`;$('deco').append(e)}
+draw();
+const st=document.createElement('div');st.id='story';document.body.append(st);
+const hero=n=>`<svg class="hero" role="img" aria-label="${n=='cow'?'البقرة':'الدب'}"><use href="#${n}"/></svg>`;
+let sg={},trip=0;
+const show=(h,b)=>{st.innerHTML='<div>'+card(h,b)+'</div>';st.scrollTop=0};
+function contract(){sg={cow:1};show('📜 عقد الدخول للمصحة',hero('cow')+hero('bear')+['cow','bear'].map(n=>`<p><b>${n=='cow'?'🐮 أنا الموقّعة أدناه، نعترف بلي أنا مريضة مجنونة في هادي المصحة':'🐻 أنا الموقّع أدناه، نعترف بلي حتى أنا مريض مجنون وما نهربش من البقرة'}</b></p><canvas id="s-${n}" width="300" height="100" aria-label="مكان التوقيع"></canvas>`).join('')+'<p>البقرة موقّعة من قبل 😎 بقا غير الدب يوقّع بصبعو ✍️</p>'+btn('🚪 ندخلو للمصحة','enter()'));const k=$('s-cow').getContext('2d');k.fillStyle='#e6007e';k.textAlign='center';k.font="italic 800 34px 'Baloo Bhaijaan 2',cursive";const ink=()=>k.fillText('البقرة 🐮💗',150,62);ink();document.fonts.ready.then(()=>{k.clearRect(0,0,300,100);ink()});pad('bear')}
+function pad(n){const c=$('s-'+n),x=c.getContext('2d');let d=false;const at=e=>{const r=c.getBoundingClientRect();return[(e.clientX-r.left)*300/r.width,(e.clientY-r.top)*100/r.height]};x.strokeStyle='#e6007e';x.lineWidth=3;x.lineCap='round';c.onpointerdown=e=>{d=true;c.setPointerCapture(e.pointerId);x.beginPath();x.moveTo(...at(e))};c.onpointermove=e=>{if(d){x.lineTo(...at(e));x.stroke();sg[n]=1}};c.onpointerup=c.onpointercancel=()=>d=false}
+function enter(){if(!sg.cow||!sg.bear)return pop(sg.cow?'بقا توقيع الدب! فيقوه 🐻':'لازم البقرة توقّع 🐮');S.signed=1;save();party();cowFile()}
+function cowFile(){show('🎀 سجل التعريف: البقرة',hero('cow')+list(['نتقلق بزاف 😤','نبكي بزاف 😭','نتشنف بزاف 🌋','نزعف ومن بعد ننسى علاش زعفت','ندير دراما على بسكويتة طاحت','نحب صاحبي… بصح نقلقو كل خمس دقايق'])+btn('🐻 سجل صاحبي','bearFile()'))}
+function bearFile(){show('🤎 سجل التعريف: الدب',hero('bear')+list(['لطيف 🌸','متربي 🎩','عاقل 🧠','كيوت بزاف 🧸','يصبر على البقرة (يستاهل ميدالية 🏅)','يضحك ويرقد ويقول «معليش»'])+btn('📁 جمعو السجلين','folder()'))}
+function folder(){show('🚨 أصدقاء مقربين جداً وخطر 🚨',`<div style="border:5px solid var(--hot);border-radius:20px;background:var(--soft);padding:8px">📁 ملف سري للغاية<br>${hero('cow')}${hero('bear')}<p><b>ممنوع يتلامسو! الخطر: 1000% ⚠️</b></p></div><p>يا دب، حط يدك على يد البقرة 👇</p><p><span class="hand">🫱🏻</span> <button class="hand" id="bh" onclick="boom()" aria-label="يد الدب">🫲🏽</button></p>`)}
+function boom(){$('bh').style.transform='translateX(35px)';$('bh').disabled=true;setTimeout(()=>{show('💥 بوووووم!! المصحة تفرقعت!',`<div style="font-size:70px">💥🏥💥</div><p>المجانين راهم يهربو…</p><div>${['🤪','🐔','🦄','🐸','🧸','🐧'].map((a,i)=>`<span class="run" style="animation-delay:${i*.25}s">${a}</span>`).join(' ')}</div><p>وحنا ثاني! 🐮🤝🐻</p>`+btn('✈️ رحلة حول العالم','trip=0;world()'));st.classList.add('boom');party();beep(90);setTimeout(()=>st.classList.remove('boom'),2200)},900)}
+const W=[['🇯🇵 اليابان','🗻🌸🍣','البقرة بكات على جال السوشي صغير، والدب رقد تحت شجرة الكرز.'],['🇮🇹 إيطاليا','🍕🛶🍝','تشنفت البقرة حيت الدب كلا آخر طرف بيتزا.'],['🇪🇸 إسبانيا','💃🌞🥘','البقرة رقصت فلامنكو وكسرت ثلاث كراسي.'],['🇫🇷 فرنسا','🗼🥐🎨','الدب قال «بونجور» للكرواسون وكلاه.'],['🇨🇭 سويسرا','🏔️🍫🐄','البقرة لقات بنات عمها، والدب تلف في الشوكولا.'],['🇩🇪 ألمانيا','🏰🥨🌲','تقلقت البقرة في القصر: ما كاش مرايا وردية!'],['🇮🇳 الهند','🕌🐘🌶️','حبة فلفل وحدة والزوج بكاو.'],['🇬🇧 لندن','🎡🚌☔','طاحت الشتا، والدب غطى البقرة بمظلتو 💗']];
+const sh=(d,f)=>`<path d="${d}" fill="${f}" stroke="#a3155f" stroke-width="2" stroke-linejoin="round"/>`;
+const A='#ff8cc6',B='#fff',C='#e6007e';
+const L=[
+['جبل فوجي',sh('M40 190L150 50L260 190Z',A)+sh('M118 91L150 50L182 91L166 82L150 96L134 82Z',B)+sh('M12 68Q50 55 88 68L85 80H15ZM25 80h9v110h-9ZM66 80h9v110h-9ZM22 96h56v8H22Z',C)],
+['برج بيزا المائل',`<g transform="rotate(8 150 190)">`+sh('M122 40h56v150h-56Z',B)+sh('M118 68h64M118 98h64M118 128h64M118 158h64','none')+sh('M132 20h36v20h-36Z',A)+'</g>'],
+['ساغرادا فاميليا',sh('M75 190V80Q90 20 105 80V190ZM115 190V55Q130 0 145 55V190ZM155 190V55Q170 0 185 55V190ZM195 190V80Q210 20 225 80V190Z',A)+sh('M125 190v-35q25-35 50 0v35Z',B)],
+['برج إيفل',sh('M90 190Q138 120 144 20H156Q162 120 210 190H180Q150 130 120 190Z',A)+sh('M122 125h56v9h-56ZM135 75h30v8h-30Z',C)],
+['جبل ماترهورن',sh('M45 190L135 70L170 22L188 80L260 190Z',B)+sh('M135 70L170 22L188 80L170 66L158 84Z',A)],
+['بوابة براندنبورغ',sh('M60 70h180v24H60Z',A)+sh('M70 94h16v96H70ZM106 94h16v96h-16ZM142 94h16v96h-16ZM178 94h16v96h-16ZM214 94h16v96h-16Z',B)+sh('M125 70l10-28h30l10 28Z',C)],
+['تاج محل',sh('M95 190v-90h110v90Z',B)+sh('M115 100Q105 60 150 30Q195 60 185 100Z',A)+sh('M62 190V60q8-18 16 0v130ZM222 190V60q8-18 16 0v130Z',B)+sh('M132 190v-40q18-35 36 0v40Z',C)],
+['ساعة بيغ بن',sh('M125 190V55h50v135Z',A)+sh('M125 55L150 8L175 55Z',C)+'<circle cx="150" cy="82" r="20" fill="#fff" stroke="#a3155f" stroke-width="3"/>'+sh('M150 68v14l11 6','none')]];
+const photo=i=>`<svg viewBox="0 0 300 230" role="img" aria-label="البقرة والدب مع ${L[i][0]}" style="width:100%;border:8px solid #fff;border-radius:18px;background:#ffd3e9;box-shadow:0 6px 0 #ff8cc6;direction:ltr"><circle cx="258" cy="34" r="18" fill="#fff"/>${L[i][1]}<path d="M0 188Q150 172 300 188V230H0Z" fill="#ffb3d7"/><use href="#cow" x="6" y="118" width="95" height="103"/><use href="#bear" x="199" y="118" width="95" height="103"/><text x="150" y="218" text-anchor="middle" font-size="16" font-weight="800" fill="#a3155f">💗 ${L[i][0]} 💗</text></svg>`;
+function world(){const w=W[trip];show(w[0],`${photo(trip)}<p><b>${w[2]}</b></p><p>🛂 جواز السفر: ${W.slice(0,trip+1).map(x=>x[0].split(' ')[0]).join(' ')}</p>`+(trip<7?btn('✈️ البلاد الجاية','trip++;world();party()'):btn('🏠 نرجعو لغرف المصحة','closeStory()')+' '+btn('🔁 نعاودو القصة','contract()')))}
+function closeStory(){st.style.display='none';draw();scrollTo(0,0)}
+const rb=document.createElement('button');rb.textContent='📜 قصة الدخول';rb.onclick=()=>{st.style.display='block';contract()};$('nav').before(rb);
+contract();
+</script>
+</body>
+</html>
